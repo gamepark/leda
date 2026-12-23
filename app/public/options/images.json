@@ -23,5 +23,25 @@
     "src": "/options/snake.webp",
     "width": 400,
     "height": 400
+  },
+  "option.tournamentRules": {
+    "src": "/options/tournament-rules.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.tournamentRules.false": {
+    "src": "/options/tournament-rules-off.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.clanSelection.1": {
+    "src": "/options/clan-selection-in-game.webp",
+    "width": 800,
+    "height": 450
+  },
+  "option.clanSelection.2": {
+    "src": "/options/clan-selection-free.webp",
+    "width": 800,
+    "height": 450
   }
 }
